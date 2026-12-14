@@ -1113,3 +1113,8 @@ h1,h2,.hero-name,.panel-name,.footer-title{font-family:Montserrat,sans-serif}
 @media (max-width:40rem){.brand{line-height:1.05}.brand-role{margin-top:0}}
 
 @media (min-width:64.01rem){.project-panel{max-height:calc(100vw * 7.55 / 16 - 380px)}}
+
+@media (min-width:64.01rem){
+.project-panel img[src*="lgs-card"],.project-panel img[src*="dewy-card"]{transform:translateY(-50px)}
+.project-panel:hover img[src*="lgs-card"],.project-panel:hover img[src*="dewy-card"]{transform:translateY(-50px) scale(1.025)}
+}
