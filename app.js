@@ -182,6 +182,20 @@
   });
 
   // Carousels: horizontal swipe track, overlay prev/next, dots, keyboard, touch swipe
+// Mobile: dewy final screens show 2 per slide (split 4-groups)
+if (window.matchMedia("(max-width:40rem)").matches) {
+  document.querySelectorAll(".screen-group-4").forEach(function (g) {
+    var slide = g.closest(".carousel-slide");
+    var imgs = Array.from(g.querySelectorAll("img"));
+    if (imgs.length !== 4 || !slide) return;
+    var cap = slide.querySelector("figcaption");
+    var clone = slide.cloneNode(true);
+    var g2 = clone.querySelector(".screen-group-4");
+    g2.innerHTML = ""; imgs.slice(2).forEach(function(i){g2.appendChild(i.cloneNode(true));});
+    g.innerHTML = ""; imgs.slice(0,2).forEach(function(i){g.appendChild(i);});
+    slide.after(clone);
+  });
+}
   document.querySelectorAll("[data-carousel]").forEach(function (root) {
     var viewportEl = root.querySelector(".carousel-viewport");
     var track = document.createElement("div");
@@ -359,3 +373,4 @@ document.querySelectorAll("[data-carousel]").forEach(function (c) {
   var count = c.querySelector("[data-carousel-count]");
   if (count) c.appendChild(count);
 });
+

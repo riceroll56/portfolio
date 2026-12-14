@@ -1100,3 +1100,10 @@ h1,h2,.hero-name,.panel-name,.footer-title{font-family:Montserrat,sans-serif}
 @media (max-width:40rem){
 .panel-scrim{background:linear-gradient(180deg,rgba(249,246,244,.97) 0%,rgba(249,246,244,.94) 55%,rgba(249,246,244,.65) 80%,rgba(249,246,244,0) 100%)}
 }
+
+@media (max-width:40rem){
+.brand{display:flex;flex-direction:column;line-height:1.15}
+.brand-role{display:block}
+.panel-scrim{background:linear-gradient(180deg,#F9F6F4 0%,#F9F6F4 62%,rgba(249,246,244,.92) 78%,rgba(249,246,244,0) 100%)}
+.screen-group-4{grid-template-columns:repeat(2,1fr)}
+}
