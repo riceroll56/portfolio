@@ -591,7 +591,7 @@ a:hover{color:var(--coral-700)}
 
 /* Works heading: number Brown 700, text Coral 400 */
 .works-num{color:#54493F}
-.works-label{color:#FF7C80}
+.works-label{color:var(--coral-600)}
 
 /* Works heading stroke per FigCraft Page Title: 1px Brown 700 bottom, 16px pad */
 #works-title{border-bottom:1px solid #54493F;padding-bottom:16px}
@@ -601,22 +601,22 @@ a:hover{color:var(--coral-700)}
 
 /* All small section labels/captions: Coral 400 */
 .eyebrow,.fact h3,.summary-grid h3,.copy h3,.chapter h3,.about-subhead,
-.case-hero h3,.rail h3,.meta h3,figcaption .cap-label{color:#FF7C80}
+.case-hero h3,.rail h3,.meta h3,figcaption .cap-label{color:var(--coral-600)}
 
 /* Case-study section titles (Research, Relationship design, etc.): Coral 400 */
-.case section h2,.project-view section h2{color:#FF7C80}
+.case section h2,.project-view section h2{color:var(--coral-600)}
 
 /* Section titles back to brown; only eyebrow labels Coral 400 */
 .case section h2,.project-view section h2{color:#54493F}
-.eyebrow{color:#FF7C80}
+.eyebrow{color:var(--coral-600)}
 
 /* Eyebrows per FigCraft: Open Sans Regular 20/30, title case, Coral 400 */
 .eyebrow{font-family:"Open Sans",system-ui,sans-serif;font-size:20px;line-height:30px;
-  font-weight:400;letter-spacing:0;text-transform:none;color:#FF7C80}
+  font-weight:400;letter-spacing:0;text-transform:none;color:var(--coral-600)}
 
 /* Eyebrows: UI label style (Open Sans Bold 14/16, +1% tracking), all caps, Coral 400 */
 .eyebrow{font-family:"Open Sans",system-ui,sans-serif;font-size:14px;line-height:16px;
-  font-weight:700;letter-spacing:.01em;text-transform:uppercase;color:#FF7C80}
+  font-weight:700;letter-spacing:.01em;text-transform:uppercase;color:var(--coral-600)}
 
 /* === Typography: only FigCraft hierarchy styles ===
    display Montserrat Bold 64/68 -3% | h1 Montserrat Bold 44/50 -2.5%
@@ -873,7 +873,7 @@ figcaption{margin-top:12px}
 .works-rows{width:100%}
 .project-panel{width:100%}
 
-.lanyard-svg-role{font-family:"Open Sans",system-ui,sans-serif;font-size:11px;font-weight:700;letter-spacing:.18em;fill:#FF7C80}
+.lanyard-svg-role{font-family:"Open Sans",system-ui,sans-serif;font-size:11px;font-weight:700;letter-spacing:.18em;fill:var(--coral-600)}
 .lanyard-svg-pill{font-family:"Open Sans",system-ui,sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.02em;fill:#F4EFEB}
 
 /* Lanyard type: lighter, airier */
@@ -1057,9 +1057,9 @@ figure.shot video{width:100%;height:auto;display:block;border-radius:12px;backgr
 #dewy-research .research-row{margin-top:48px;align-items:start}
 #dewy-research .research-row:first-of-type{margin-top:32px}
 
-.summary-grid h3{color:#FF7C80}
+.summary-grid h3{color:var(--coral-600)}
 
-.summary-grid .eyebrow{color:#FF7C80}
+.summary-grid .eyebrow{color:var(--coral-600)}
 
 .eyebrow.eyebrow-brown{color:#54493F!important}
 
