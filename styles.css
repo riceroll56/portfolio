@@ -1121,3 +1121,10 @@ h1,h2,.hero-name,.panel-name,.footer-title{font-family:Montserrat,sans-serif}
 }
 
 @media (min-width:64.01rem){.project-panel{height:440px;max-height:none;min-height:440px;aspect-ratio:auto}}
+
+@media (min-width:64.01rem){
+.project-panel .panel-img{width:1480px!important;height:440px!important;left:50%!important;margin-left:-740px;top:0!important}
+.project-panel img[src*="lgs-card"],.project-panel img[src*="dewy-card"]{width:1806px!important;height:625px!important;margin-left:-903px}
+.project-panel img[src*="lgs-card"]{top:-76px!important}
+.project-panel img[src*="dewy-card"]{top:73px!important}
+}
