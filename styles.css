@@ -1092,3 +1092,11 @@ h1,h2,.hero-name,.panel-name,.footer-title{font-family:Montserrat,sans-serif}
 .lanyard-svg-name{font-size:16px}
 .lanyard-svg-role{font-size:12px}
 .lanyard-svg-text{font-size:13px}
+
+@media (max-width:40rem){
+.project-panel::after{background:linear-gradient(to top,rgba(249,246,244,.97) 0%,rgba(249,246,244,.92) 45%,rgba(249,246,244,.55) 75%,rgba(249,246,244,0) 100%)}
+}
+
+@media (max-width:40rem){
+.panel-scrim{background:linear-gradient(180deg,rgba(249,246,244,.97) 0%,rgba(249,246,244,.94) 55%,rgba(249,246,244,.65) 80%,rgba(249,246,244,0) 100%)}
+}
