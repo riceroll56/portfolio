@@ -307,7 +307,7 @@ body{padding-top:var(--nav-h)}
 .site-nav .wrap{height:100%;padding-block:16px;align-items:center}
 .brand{display:grid;gap:2px;line-height:16px}
 .brand-name{font-family:var(--font-body);font-size:14px;font-weight:700;letter-spacing:.01em;color:var(--brown-700)}
-.brand-role{font-family:var(--font-body);font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--coral-400)}
+.brand-role{font-family:var(--font-body);font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--coral-600)}
 /* Tab/Nav Tab from FigCraft: gap 32; Tab/Nav Button padding 16px vertical /
    8px horizontal, text 14/16 bold Open Sans Brown 700, letter-spacing 1%,
    active = 1px Coral 400 underline 6px below the label */
@@ -567,10 +567,10 @@ body{padding-top:var(--nav-h)}
   --shadow:0 18px 44px rgba(84,73,63,.14)}
 
 /* Coral 400 for accent text */
-:root{--accent-text:#FF7C80}
+:root{--accent-text:var(--coral-600)}
 a,.eyebrow,.side-nav-list a.active,.hero h1 .accent,.summary-grid h3,.fact h3,
 .site-footer h2 .accent{color:var(--accent-text)}
-a:hover{color:var(--coral-500)}
+a:hover{color:var(--coral-700)}
 .brand em,.row-desc,.about-subhead,.next-project a:hover{color:var(--accent-text)}
 
 /* Primary button (Explore the work): dark brown bg, Brown 100 text */
@@ -1128,3 +1128,6 @@ h1,h2,.hero-name,.panel-name,.footer-title{font-family:Montserrat,sans-serif}
 .project-panel img[src*="lgs-card"]{top:-76px!important}
 .project-panel img[src*="dewy-card"]{top:73px!important}
 }
+
+/* Footer is dark: coral accent stays light for contrast there */
+.site-footer h2 .accent{color:var(--coral-400)}
