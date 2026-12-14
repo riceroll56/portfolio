@@ -1131,3 +1131,5 @@ h1,h2,.hero-name,.panel-name,.footer-title{font-family:Montserrat,sans-serif}
 
 /* Footer is dark: coral accent stays light for contrast there */
 .site-footer h2 .accent{color:var(--coral-400)}
+
+:root{color-scheme:only light}
