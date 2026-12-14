@@ -1119,3 +1119,5 @@ h1,h2,.hero-name,.panel-name,.footer-title{font-family:Montserrat,sans-serif}
 .project-panel img[src*="lgs-card"]{top:calc(-6% - 50px)!important}
 .project-panel img[src*="dewy-card"]{top:calc(28% - 50px)!important}
 }
+
+@media (min-width:64.01rem){.project-panel{height:440px;max-height:none;min-height:440px;aspect-ratio:auto}}
