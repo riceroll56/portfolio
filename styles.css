@@ -1223,3 +1223,12 @@ background:linear-gradient(to bottom,var(--brown-800) 0%,color-mix(in srgb,var(-
 [data-theme="dark"] .toggle-switch:before{left:3px;background:var(--brown-800)}
 [data-theme="dark"] .toggle-switch:after{top:-2px;width:28px;height:28px}
 }
+.icon-moon,.icon-sun{display:none}
+@media (max-width:40rem){
+.toggle-switch{width:40px;height:40px;border-radius:50%;background:var(--brown-700);display:inline-flex;align-items:center;justify-content:center;color:var(--brown-100)}
+.toggle-switch:before,.toggle-switch:after{display:none}
+[data-theme="dark"] .toggle-switch{background:var(--brown-100);color:var(--brown-800)}
+.icon-moon{display:block}
+[data-theme="dark"] .icon-moon{display:none}
+[data-theme="dark"] .icon-sun{display:block}
+}
