@@ -1200,3 +1200,5 @@ background:linear-gradient(to bottom,var(--brown-800) 0%,color-mix(in srgb,var(-
 .mode-toggle{position:relative}
 .mode-toggle .tooltip{bottom:auto;top:calc(100% + 8px)}
 .mode-toggle:hover .tooltip,.mode-toggle:focus-within .tooltip{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.tooltip{text-transform:uppercase}
+[data-theme="dark"] .tooltip{background:var(--brown-50);color:var(--brown-900)}
