@@ -1213,3 +1213,4 @@ background:linear-gradient(to bottom,var(--brown-800) 0%,color-mix(in srgb,var(-
 [data-theme="dark"] .tooltip{background:var(--inverse-bg);color:var(--inverse-text)}
 .mode-toggle:focus-within .tooltip{opacity:0;visibility:hidden}
 .mode-toggle:hover .tooltip{opacity:1;visibility:visible;transform:translate(-50%,0)}
+@media (max-width:40rem){.mode-toggle span.theme-icon{display:block}}
