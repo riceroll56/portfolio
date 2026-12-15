@@ -1249,3 +1249,9 @@ background:linear-gradient(to bottom,var(--brown-800) 0%,color-mix(in srgb,var(-
 [data-theme="dark"] .toggle-switch:before{left:3px;background:var(--brown-800)}
 [data-theme="dark"] .toggle-switch:after{top:-2px;right:2px;width:30px;height:30px;background:var(--brown-100)}
 }
+@media (max-width:64rem){
+.toggle-switch{width:40px;height:24px;border-radius:12px}
+.toggle-switch:before{top:4px;left:20px;width:16px;height:16px}
+[data-theme="dark"] .toggle-switch:before{left:4px}
+[data-theme="dark"] .toggle-switch:after{width:26px;height:26px}
+}
