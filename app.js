@@ -380,8 +380,8 @@ document.querySelectorAll("[data-carousel]").forEach(function (c) {
   var saved=null;
   try{saved=localStorage.getItem('theme')}catch(e){}
   function apply(t){
-    if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');if(btn){btn.textContent='Light';btn.setAttribute('aria-label','Switch to light mode')}}
-    else{document.documentElement.removeAttribute('data-theme');if(btn){btn.textContent='Dark';btn.setAttribute('aria-label','Switch to dark mode')}}
+    if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');if(btn){btn.setAttribute('aria-label','Switch to light mode')}}
+    else{document.documentElement.removeAttribute('data-theme');if(btn){btn.setAttribute('aria-label','Switch to dark mode')}}
   }
   apply(saved==='dark'?'dark':'light');
   if(btn)btn.addEventListener('click',function(){
@@ -390,3 +390,10 @@ document.querySelectorAll("[data-carousel]").forEach(function (c) {
     try{localStorage.setItem('theme',next)}catch(e){}
   });
 })();
+document.querySelectorAll('.label-dark,.label-light').forEach(function(el){
+  el.addEventListener('click',function(){
+    var want=el.classList.contains('label-dark')?'dark':'light';
+    var cur=document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light';
+    if(want!==cur)document.getElementById('theme-toggle').click();
+  });
+});
