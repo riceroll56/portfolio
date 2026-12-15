@@ -380,8 +380,8 @@ document.querySelectorAll("[data-carousel]").forEach(function (c) {
   var saved=null;
   try{saved=localStorage.getItem('theme')}catch(e){}
   function apply(t){
-    if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');if(btn){btn.setAttribute('aria-label','Switch to light mode')}}
-    else{document.documentElement.removeAttribute('data-theme');if(btn){btn.setAttribute('aria-label','Switch to dark mode')}}
+    if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');if(btn){btn.setAttribute('aria-label','Switch to light mode');btn.title='Switch to light'}}
+    else{document.documentElement.removeAttribute('data-theme');if(btn){btn.setAttribute('aria-label','Switch to dark mode');btn.title='Switch to dark'}}
   }
   apply(saved==='dark'?'dark':'light');
   if(btn)btn.addEventListener('click',function(){
