@@ -1194,3 +1194,4 @@ background:linear-gradient(to bottom,var(--brown-800) 0%,color-mix(in srgb,var(-
 [data-theme="dark"] .toggle-switch:before{left:4px;background:var(--brown-800)}
 [data-theme="dark"] .toggle-switch:after{top:-2px;right:2px;width:32px;height:32px;border-radius:16px;background:var(--brown-100)}
 @media (max-width:40rem){.mode-toggle{margin-left:12px}.mode-toggle span{display:none}}
+[data-theme="dark"] .chip:hover,[data-theme="dark"] .skill-chip:hover{background:var(--brown-900);color:var(--brown-100);border-color:var(--brown-600);transform:none}
