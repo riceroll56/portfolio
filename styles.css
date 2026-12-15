@@ -1214,3 +1214,12 @@ background:linear-gradient(to bottom,var(--brown-800) 0%,color-mix(in srgb,var(-
 .mode-toggle:focus-within .tooltip{opacity:0;visibility:hidden}
 .mode-toggle:hover .tooltip{opacity:1;visibility:visible;transform:translate(-50%,0)}
 @media (max-width:40rem){.mode-toggle span.theme-icon{display:block}}
+@media (max-width:40rem){
+.mode-toggle span.theme-icon{display:none}
+.toggle-switch{width:40px;height:24px;border-radius:12px;background:var(--brown-700)}
+.toggle-switch:before{display:block;top:3px;left:19px;width:18px;height:18px;background:var(--brown-100)}
+.toggle-switch:after{display:block}
+[data-theme="dark"] .toggle-switch{background:var(--brown-100)}
+[data-theme="dark"] .toggle-switch:before{left:3px;background:var(--brown-800)}
+[data-theme="dark"] .toggle-switch:after{top:-2px;width:28px;height:28px}
+}
