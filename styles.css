@@ -1240,3 +1240,12 @@ background:linear-gradient(to bottom,var(--brown-800) 0%,color-mix(in srgb,var(-
 [data-theme="dark"] .icon-moon{display:none}
 [data-theme="dark"] .icon-sun{display:block}
 }
+@media (max-width:64rem){
+.icon-moon,.icon-sun{display:none!important}
+.toggle-switch{width:44px;height:26px;border-radius:13px;background:var(--brown-700);display:inline-block}
+.toggle-switch:before{display:block;top:3px;left:23px;width:20px;height:20px;background:var(--brown-100)}
+.toggle-switch:after{display:block}
+[data-theme="dark"] .toggle-switch{background:var(--brown-100)}
+[data-theme="dark"] .toggle-switch:before{left:3px;background:var(--brown-800)}
+[data-theme="dark"] .toggle-switch:after{top:-2px;right:2px;width:30px;height:30px;background:var(--brown-100)}
+}
