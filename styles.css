@@ -1180,3 +1180,4 @@ background:linear-gradient(to bottom,var(--brown-800) 0%,color-mix(in srgb,var(-
 [data-theme="dark"] .dewy-panel{background:var(--brown-200)}
 [data-theme="dark"] .side-nav{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;border:none;box-shadow:none}
 @media (max-width:64rem){[data-theme="dark"] .side-nav{background:color-mix(in srgb,var(--brown-800) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}}
+.panel-scrim{inset:-70% 0 auto 0;left:0;right:0;width:100%;height:140%;filter:none;border-radius:0}
