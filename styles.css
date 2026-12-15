@@ -1133,3 +1133,50 @@ h1,h2,.hero-name,.panel-name,.footer-title{font-family:Montserrat,sans-serif}
 .site-footer h2 .accent{color:var(--coral-400)}
 
 :root{color-scheme:only light}
+
+/* Dark mode (toggle in nav; tokens only) */
+.theme-toggle{font:inherit;font-size:14px;font-weight:600;cursor:pointer;background:transparent;border:1px solid var(--border-strong);border-radius:999px;padding:6px 14px;color:var(--text-secondary)}
+.theme-toggle:hover{color:var(--text)}
+[data-theme="dark"]{color-scheme:dark;--brown-800:#39312A;--brown-900:#221D18;--brown-950:#14100D;
+--bg:var(--brown-800);--surface:var(--brown-900);--surface-alt:var(--brown-100);
+--text:var(--brown-50);--text-secondary:var(--brown-200);--text-muted:var(--brown-300);
+--border:var(--brown-700);--border-strong:var(--brown-600);--accent:var(--coral-400);
+--accent-hover:var(--coral-300);--accent-soft:var(--coral-950);--accent-text:var(--coral-400);
+--focus:var(--coral-400);--nav-bg:color-mix(in srgb,var(--brown-900) 82%,transparent);
+--chip-bg:var(--brown-900);--chip-border:var(--brown-600);--card-bg:var(--brown-900);--caption:var(--brown-300)}
+[data-theme="dark"] body{background:var(--brown-800);color:var(--brown-50)}
+[data-theme="dark"] .site-nav{background:color-mix(in srgb,var(--brown-900) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom-color:var(--brown-700)}
+[data-theme="dark"] .brand-name{color:var(--brown-50)}
+[data-theme="dark"] .brand-role{color:var(--coral-400)}
+[data-theme="dark"] .nav-links a{color:var(--brown-200)}
+[data-theme="dark"] .nav-links a:hover,[data-theme="dark"] .nav-links a[aria-current="page"]{color:var(--brown-50)}
+[data-theme="dark"] .nav-links a::after{background:var(--coral-400)}
+[data-theme="dark"] h1,[data-theme="dark"] h2,[data-theme="dark"] h3{color:var(--brown-50)}
+[data-theme="dark"] p,[data-theme="dark"] li{color:var(--brown-100)}
+[data-theme="dark"] .hero-sub{color:var(--coral-200)}
+[data-theme="dark"] .eyebrow,[data-theme="dark"] .summary-grid .eyebrow{color:var(--coral-400)}
+[data-theme="dark"] .eyebrow-brown,[data-theme="dark"] .eyebrow.eyebrow-brown{color:var(--brown-300)!important}
+[data-theme="dark"] a{color:var(--coral-400)}
+[data-theme="dark"] a:hover{color:var(--coral-300)}
+[data-theme="dark"] .side-nav-list a{color:var(--brown-200)}
+[data-theme="dark"] .side-nav-list a:hover{color:var(--brown-50)}
+[data-theme="dark"] .side-nav-list a.active{color:var(--coral-400);border-left-color:var(--coral-400)}
+[data-theme="dark"] .side-nav-toggle{background:var(--brown-900);color:var(--brown-50);border-color:var(--brown-600)}
+[data-theme="dark"] .close-project{background:var(--brown-900);color:var(--brown-50)}
+[data-theme="dark"] figure.shot img,[data-theme="dark"] figure.shot video,[data-theme="dark"] .product-shots figure.shot img{background:var(--brown-100)}
+[data-theme="dark"] figcaption{color:var(--brown-300)}
+[data-theme="dark"] .carousel{background:var(--brown-800)}
+[data-theme="dark"] .carousel-viewport{background:linear-gradient(to bottom,var(--brown-100) calc(100% - 48px),var(--brown-200) calc(100% - 48px))}
+[data-theme="dark"] .carousel-slide{background:transparent}
+[data-theme="dark"] .carousel .carousel-slide figcaption{background:var(--brown-200);color:var(--brown-700)}
+[data-theme="dark"] .chip,[data-theme="dark"] .skill-chip{background:var(--brown-900);color:var(--brown-100);border-color:var(--brown-600)}
+[data-theme="dark"] .site-footer{background:var(--brown-950);color:var(--brown-50)}
+[data-theme="dark"] .footer-links a{color:var(--brown-100)}
+[data-theme="dark"] .panel-scrim{inset:-70% 0 auto 0;left:0;right:0;width:100%;height:140%;filter:none;border-radius:0;
+background:linear-gradient(to bottom,var(--brown-800) 0%,color-mix(in srgb,var(--brown-800) 96%,transparent) 55%,color-mix(in srgb,var(--brown-800) 55%,transparent) 85%,transparent 100%)}
+[data-theme="dark"] .panel-name,[data-theme="dark"] .panel-role{color:var(--brown-50)}
+[data-theme="dark"] .panel-company,[data-theme="dark"] .panel-when,[data-theme="dark"] .panel-meta{color:var(--brown-200)}
+[data-theme="dark"] .panel-line{color:var(--brown-100)}
+[data-theme="dark"] .dewy-panel{background:var(--brown-200)}
+[data-theme="dark"] .side-nav{background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;border:none;box-shadow:none}
+@media (max-width:64rem){[data-theme="dark"] .side-nav{background:color-mix(in srgb,var(--brown-800) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}}

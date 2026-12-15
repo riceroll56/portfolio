@@ -374,3 +374,19 @@ document.querySelectorAll("[data-carousel]").forEach(function (c) {
   if (count) c.appendChild(count);
 });
 
+// Theme toggle (light default, remembers choice)
+(function(){
+  var btn=document.getElementById('theme-toggle');
+  var saved=null;
+  try{saved=localStorage.getItem('theme')}catch(e){}
+  function apply(t){
+    if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');if(btn){btn.textContent='Light';btn.setAttribute('aria-label','Switch to light mode')}}
+    else{document.documentElement.removeAttribute('data-theme');if(btn){btn.textContent='Dark';btn.setAttribute('aria-label','Switch to dark mode')}}
+  }
+  apply(saved==='dark'?'dark':'light');
+  if(btn)btn.addEventListener('click',function(){
+    var next=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+    apply(next);
+    try{localStorage.setItem('theme',next)}catch(e){}
+  });
+})();
