@@ -1241,3 +1241,8 @@ background:linear-gradient(to bottom,var(--brown-800) 0%,color-mix(in srgb,var(-
 [data-theme="dark"] .toggle-switch:before{left:4px}
 [data-theme="dark"] .toggle-switch:after{width:26px;height:26px}
 }
+
+/* Project layout restore */
+.project-layout{display:block}
+@media (min-width:64.01rem){.project-content{margin-left:248px}}
+@media (max-width:64rem){.project-content{margin-left:0}}
