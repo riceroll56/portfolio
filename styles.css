@@ -1210,3 +1210,6 @@ background:linear-gradient(to bottom,var(--brown-800) 0%,color-mix(in srgb,var(-
 .theme-icon{display:block;font-size:22px;line-height:40px;text-align:center;color:var(--text)}
 .mode-toggle{margin-left:8px}
 }
+[data-theme="dark"] .tooltip{background:var(--inverse-bg);color:var(--inverse-text)}
+.mode-toggle:focus-within .tooltip{opacity:0;visibility:hidden}
+.mode-toggle:hover .tooltip{opacity:1;visibility:visible;transform:translate(-50%,0)}
