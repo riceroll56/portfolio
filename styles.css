@@ -1202,3 +1202,11 @@ background:linear-gradient(to bottom,var(--brown-800) 0%,color-mix(in srgb,var(-
 .mode-toggle:hover .tooltip,.mode-toggle:focus-within .tooltip{opacity:1;visibility:visible;transform:translate(-50%,0)}
 .tooltip{text-transform:uppercase}
 [data-theme="dark"] .tooltip{background:var(--brown-50);color:var(--brown-900)}
+.theme-icon{display:none}
+@media (max-width:40rem){
+.toggle-switch{width:40px;height:40px;border-radius:999px;background:transparent}
+.toggle-switch:before,.toggle-switch:after{display:none}
+[data-theme="dark"] .toggle-switch{background:transparent}
+.theme-icon{display:block;font-size:22px;line-height:40px;text-align:center;color:var(--text)}
+.mode-toggle{margin-left:8px}
+}
