@@ -1227,3 +1227,17 @@ background:linear-gradient(to bottom,var(--brown-800) 0%,color-mix(in srgb,var(-
 [data-theme="dark"] .toggle-switch:before{left:4px}
 [data-theme="dark"] .toggle-switch:after{width:26px;height:26px}
 }
+
+/* Toggle final sizing (restore) */
+.toggle-switch{width:48px;height:28px;border-radius:14px;background:var(--brown-700);position:relative;overflow:hidden;flex:none}
+.toggle-switch:before{content:"";position:absolute;top:4px;left:24px;width:20px;height:20px;border-radius:50%;background:var(--brown-100);transition:left 200ms ease-in-out}
+.toggle-switch:after{content:"";position:absolute;top:14px;right:2px;width:1px;height:1px;border-radius:50%;background:var(--brown-700);transition:all 200ms ease-in-out}
+[data-theme="dark"] .toggle-switch{background:var(--brown-100)}
+[data-theme="dark"] .toggle-switch:before{left:4px;background:var(--brown-800)}
+[data-theme="dark"] .toggle-switch:after{top:-2px;right:2px;width:32px;height:32px;background:var(--brown-100)}
+@media (max-width:64rem){
+.toggle-switch{width:40px;height:24px;border-radius:12px}
+.toggle-switch:before{top:4px;left:20px;width:16px;height:16px}
+[data-theme="dark"] .toggle-switch:before{left:4px}
+[data-theme="dark"] .toggle-switch:after{width:26px;height:26px}
+}
